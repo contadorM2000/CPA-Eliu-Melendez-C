@@ -266,20 +266,24 @@ Solicitar Consulta
 Complete sus datos y describa el servicio que necesita.
 </p>
 
-<form>
+<form action="https://formspree.io/f/xppdgayw" method="POST">
+    
+<input type="hidden" name="_subject" value="Nueva solicitud desde la página web CPA Eliú Meléndez">
+
+<input type="hidden" name="_next" value="https://contadorm2000.github.io/CPA-Eliu-Melendez-C/">
 
 <label>Nombre Completo</label>
-<input type="text" required>
+<input type="text" name="nombre" required>
 
 <label>Teléfono</label>
-<input type="tel" required>
+<input type="tel" name="telefono" required>
 
 <label>Correo Electrónico</label>
-<input type="email" required>
+<input type="email" name="email" required>
 
 <label>Servicio Requerido</label>
 
-<select>
+<select name="servicio">
 <option>Certificación de Ingresos</option>
 <option>Flujos de Caja Proyectados</option>
 <option>Atestiguamientos</option>
@@ -294,7 +298,7 @@ Complete sus datos y describa el servicio que necesita.
 
 <label>Describa su necesidad</label>
 
-<textarea rows="6"></textarea>
+<textarea name="mensaje" rows="6"></textarea>
 
 <button type="submit">
 Enviar Solicitud
