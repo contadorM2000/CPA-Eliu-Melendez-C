@@ -5,20 +5,321 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>CPA Eliú Meléndez Conejo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#0b2c5f,#164a91);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.hero-img{
+    width:90%;
+    max-width:700px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-8px);}
+    100%{transform:translateY(0px);}
+}
+
+h1{
+    margin-top:25px;
+    font-size:2.5rem;
+}
+
+.subtitle{
+    font-size:1.3rem;
+    margin-top:10px;
+    color:#d8e6ff;
+}
+
+.contact-btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#25d366;
+    color:white;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.contact-btn:hover{
+    background:#1fb956;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.section-title{
+    text-align:center;
+    color:#0b2c5f;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0b2c5f;
+}
+
+.contact-info{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    margin-top:50px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.form-section{
+    margin-top:50px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+button{
+    background:#0b2c5f;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#164a91;
+}
+
+footer{
+    background:#0b2c5f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+.whatsapp-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25d366;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:bold;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+</style>
 </head>
 
 <body>
 
+<header>
+
+<img src="CPA Eliu MC.png" alt="CPA Eliú Meléndez Conejo" class="hero-img">
+
 <h1>CPA Eliú Meléndez Conejo</h1>
 
-<h2>Contador Público Autorizado</h2>
+<p class="subtitle">
+Contador Público Autorizado
+</p>
 
-<img src="CPA Eliu MC.png" width="600">
+<a class="contact-btn" href="#formulario">
+Solicitar Consulta
+</a>
 
-<p>Email: emelendez0412@gmail.com</p>
+</header>
 
-<p>WhatsApp: +506 8828-1491</p>
+<div class="container">
+
+<h2 class="section-title">Servicios Disponibles</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Certificación de Ingresos</h3>
+</div>
+
+<div class="card">
+<h3>Flujos de Caja Proyectados</h3>
+</div>
+
+<div class="card">
+<h3>Atestiguamientos</h3>
+</div>
+
+<div class="card">
+<h3>Costeos de Importaciones</h3>
+</div>
+
+<div class="card">
+<h3>Certificación de Idoneidad</h3>
+</div>
+
+<div class="card">
+<h3>Auditorías Financieras</h3>
+</div>
+
+<div class="card">
+<h3>Certificación de Estados Financieros</h3>
+</div>
+
+<div class="card">
+<h3>Declaraciones Juradas</h3>
+</div>
+
+<div class="card">
+<h3>Servicios de Contaduría Privada</h3>
+</div>
+
+<div class="card">
+<h3>Asesoría en Contratación Administrativa</h3>
+</div>
+
+</div>
+
+<div class="contact-info">
+
+<h2>Información de Contacto</h2>
+
+<p><strong>Correo:</strong> emelendez0412@gmail.com</p>
+
+<p><strong>Teléfono / WhatsApp:</strong> +506 8828-1491</p>
+
+</div>
+
+<div class="contact-info">
+
+<h2>Próximamente</h2>
+
+<p>En un futuro cercano estaremos brindando también:</p>
+
+<ul style="margin-left:20px;margin-top:10px;">
+<li>Análisis de Crédito</li>
+<li>Servicios de Logística</li>
+</ul>
+
+</div>
+
+<div class="form-section" id="formulario">
+
+<h2>Solicitar Información</h2>
+
+<p>
+Complete sus datos y describa el servicio que necesita.
+</p>
+
+<form>
+
+<label>Nombre Completo</label>
+<input type="text" required>
+
+<label>Teléfono</label>
+<input type="tel" required>
+
+<label>Correo Electrónico</label>
+<input type="email" required>
+
+<label>Servicio Requerido</label>
+
+<select>
+<option>Certificación de Ingresos</option>
+<option>Flujos de Caja Proyectados</option>
+<option>Atestiguamientos</option>
+<option>Costeos de Importaciones</option>
+<option>Certificación de Idoneidad</option>
+<option>Auditorías Financieras</option>
+<option>Certificación de Estados Financieros</option>
+<option>Declaraciones Juradas</option>
+<option>Contaduría Privada</option>
+<option>Contratación Administrativa</option>
+</select>
+
+<label>Describa su necesidad</label>
+
+<textarea rows="6"></textarea>
+
+<button type="submit">
+Enviar Solicitud
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+
+CPA Eliú Meléndez Conejo<br>
+Contador Público Autorizado
+
+</footer>
+
+<a class="whatsapp-float"
+href="https://wa.me/50688281491"
+target="_blank">
+
+WhatsApp
+
+</a>
 
 </body>
 </html>
